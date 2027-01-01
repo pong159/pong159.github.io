@@ -3,8 +3,9 @@
   "banner_notice": {
     "enabled": true,
     "badge": "ประกาศล่าสุด",
-    "text": "Tela Studio v1.4.2 เปิดให้ดาวน์โหลดแล้ว! ผู้ใช้เดิมเวอร์ชัน v1.3.8 ลงไป แนะนำดาวน์โหลดไฟล์ .zip ใหม่แตกทับโฟลเดอร์เดิมครับ",
-    "link_label": "ดาวน์โหลด v1.4.2 ↗",
+    "github_repo": "pong159/Tela-Studio-Pro-Portable",
+    "text": "Tela Studio {{LATEST_VERSION}} เปิดให้ดาวน์โหลดแล้ว! ผู้ใช้เดิมเวอร์ชัน v1.3.8 ลงไป แนะนำดาวน์โหลดไฟล์ .zip ใหม่แตกทับโฟลเดอร์เดิมครับ",
+    "link_label": "ดาวน์โหลดโปรแกรมฟรี {{LATEST_VERSION}} ↗",
     "link_url": "https://github.com/pong159/Tela-Studio-Pro-Portable/releases/latest"
   },
   "news": [
@@ -14,7 +15,7 @@
       "tag_type": "release",
       "title": "ปล่อยอัปเดต Tela Studio v1.4.2 — พูดไทยชัดขึ้น & ปรับค่าอัตโนมัติตามสเปกเครื่อง",
       "summary": "ปรับ Preset ตัวละครพูดไทยเป็นโหมดความคมชัดสูง 90%+, เพิ่มตัวเลือกกำหนดจำนวนช็อต 1–5 ช็อต และเพิ่มตารางสเปก GPU VRAM ↔ RAM เครื่องชัดเจน",
-      "link_label": "ดาวน์โหลด v1.4.2",
+      "link_label": "ดาวน์โหลดโปรแกรมฟรี v1.4.2",
       "link_url": "https://github.com/pong159/Tela-Studio-Pro-Portable/releases/latest"
     },
     {
@@ -41,6 +42,7 @@
       "id": "tela-studio",
       "name": "Tela Studio",
       "version": "v1.4.2",
+      "github_repo": "pong159/Tela-Studio-Pro-Portable",
       "status": "active",
       "status_label": "พร้อมใช้งาน · ฟรีตลอดชีพ",
       "tagline": "สตูดิโอสร้างวิดีโอพร้อมเสียงพูดภาษาไทยและภาพนิ่ง AI รันบนการ์ดจอ NVIDIA RTX ในเครื่องตัวเอง 100% ไม่มีลายน้ำ",
@@ -53,36 +55,19 @@
         "รองรับ Windows 10/11 และ Linux / RunPod / Vast.ai"
       ],
       "primary_btn": {
-        "label": "⬇ ดาวน์โหลดเวอร์ชันล่าสุด",
+        "label": "⬇ ดาวน์โหลดโปรแกรมฟรี (เวอร์ชันล่าสุด)",
         "url": "https://github.com/pong159/Tela-Studio-Pro-Portable/releases/latest"
       },
       "secondary_btns": [
         {
           "label": "🌐 หน้าข้อมูลโปรแกรม",
-          "url": "https://github.com/pong159/Tela-Studio-Pro-Portable"
+          "url": "https://pong159.github.io/Tela-Studio-Pro-Portable/"
         },
         {
           "label": "▶ คลิปสอนใช้งาน",
           "url": "https://youtube.com/playlist?list=PLOtXxqWwc7Tk&si=LstnubrocQrHhU01"
         }
       ]
-    },
-    {
-      "id": "next-project",
-      "name": "โปรเจกต์ใหม่ (Coming Soon)",
-      "version": "เร็วๆ นี้",
-      "status": "upcoming",
-      "status_label": "กำลังพัฒนา",
-      "tagline": "สตูดิโอ AI โฉมใหม่ ที่ใช้งานง่ายและครบเครื่องกว่าเดิม — รอติดตามข่าวเปิดตัวและรายละเอียดเพิ่มเติมได้ทางหน้านี้ครับ",
-      "image_light": "",
-      "image_dark": "",
-      "highlights": [
-        "ออกแบบหน้าจอใหม่หมด ให้มือใหม่เริ่มใช้งานได้ทันที",
-        "รวมเครื่องมือสร้างสรรค์ AI ที่จำเป็นไว้ในที่เดียว",
-        "อัปเดตข่าวสารและวันเปิดตัวที่หน้านี้ก่อนใคร"
-      ],
-      "primary_btn": null,
-      "secondary_btns": []
     }
   ],
   "qa": [

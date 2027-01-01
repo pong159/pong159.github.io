@@ -303,14 +303,15 @@
     }
     .project-card {
       display: grid;
-      grid-template-columns: 1.15fr 1fr;
-      gap: 24px;
-      align-items: center;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
     }
     .project-card.no-media {
       grid-template-columns: 1fr;
     }
     .project-media {
+      width: 100%;
       border-radius: 12px;
       overflow: hidden;
       border: 1px solid var(--border);
@@ -347,9 +348,10 @@
     }
     .project-list {
       list-style: none;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
       display: grid;
-      gap: 6px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 8px 18px;
       font-size: 14px;
     }
     .project-list li::before {
@@ -419,9 +421,20 @@
       transform: translateY(-2px);
     }
     .contact-ico {
-      font-size: 26px;
-      line-height: 1;
+      width: 38px;
+      height: 38px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
     }
+    .contact-ico svg {
+      width: 34px;
+      height: 34px;
+      display: block;
+    }
+    .contact-ico.gh-ico { color: #181717; }
+    html[data-theme="dark"] .contact-ico.gh-ico { color: #f0f6fc; }
     .contact-card strong { display: block; font-size: 15px; }
     .contact-card span { font-size: 13px; color: var(--muted); }
 
@@ -449,8 +462,8 @@
         <span class="brand-pill mono">HUB</span>
       </a>
       <nav class="nav" aria-label="เมนูหลัก">
-        <a href="#news">ข่าวอัปเดต</a>
         <a href="#projects">โปรเจกต์ทั้งหมด</a>
+        <a href="#news">ข่าวอัปเดต</a>
         <a href="#qa">Q&amp;A</a>
         <a href="#contact">ติดต่อ</a>
       </nav>
@@ -471,20 +484,20 @@
       </div>
     </section>
 
-    <section id="news">
-      <div class="sec-head">
-        <h2>📢 ข่าวสารและอัปเดตล่าสุด</h2>
-        <span class="sec-sub" id="updated-at-label">อัปเดตล่าสุด: 2026-12-31</span>
-      </div>
-      <div class="news-grid" id="news-grid"></div>
-    </section>
-
     <section id="projects">
       <div class="sec-head">
         <h2>🚀 โปรเจกต์ทั้งหมด</h2>
         <span class="sec-sub">เครื่องมือ AI ฟรีสำหรับครีเอเตอร์และสายทำคลิป</span>
       </div>
       <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <section id="news">
+      <div class="sec-head">
+        <h2>📢 ข่าวสารและอัปเดตล่าสุด</h2>
+        <span class="sec-sub" id="updated-at-label">อัปเดตล่าสุด: 2026-12-31</span>
+      </div>
+      <div class="news-grid" id="news-grid"></div>
     </section>
 
     <section id="qa">
@@ -497,26 +510,40 @@
 
     <section id="contact">
       <div class="sec-head">
-        <h2>📘 ช่องทางติดตาม &amp; ติดต่อ</h2>
+        <h2>🌐 ช่องทางติดตาม &amp; ติดต่อ</h2>
         <span class="sec-sub">สอบถามปัญหา ขอโค้ดปลดล็อก หรือติดตามคลิปสอนใหม่ๆ</span>
       </div>
       <div class="contact-grid">
         <a class="card contact-card" href="https://www.facebook.com/KhumsubReel" target="_blank" rel="noopener noreferrer">
-          <div class="contact-ico">📘</div>
+          <div class="contact-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="11" fill="#1877F2"/>
+              <path d="M15.12 12.89l.44-2.85h-2.74V8.19c0-.78.38-1.54 1.61-1.54h1.24V4.22s-1.13-.19-2.21-.19c-2.25 0-3.73 1.37-3.73 3.84v2.17H7.22v2.85h2.51v6.9a9.9 9.9 0 003.09 0v-6.9h2.3z" fill="#fff"/>
+            </svg>
+          </div>
           <div>
             <strong>Facebook: Khumsub Reel</strong>
             <span>แจ้งปัญหา · สอบถามการใช้งาน · ติดตามข่าว</span>
           </div>
         </a>
         <a class="card contact-card" href="https://www.youtube.com/@khumsubreel" target="_blank" rel="noopener noreferrer">
-          <div class="contact-ico">▶️</div>
+          <div class="contact-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z" fill="#FF0000"/>
+              <path d="M9.75 15.02l5.75-3.27-5.75-3.27v6.54z" fill="#fff"/>
+            </svg>
+          </div>
           <div>
             <strong>YouTube: @khumsubreel</strong>
             <span>คลิปสอนใช้งานทีละขั้นตอน &amp; ตัวอย่างผลงาน</span>
           </div>
         </a>
         <a class="card contact-card" href="https://github.com/pong159" target="_blank" rel="noopener noreferrer">
-          <div class="contact-ico">📦</div>
+          <div class="contact-ico gh-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 1.5C6.2 1.5 1.5 6.2 1.5 12c0 4.64 3.01 8.58 7.18 9.97.52.1.72-.23.72-.5 0-.25-.01-1.07-.01-1.94-2.92.63-3.54-1.24-3.54-1.24-.48-1.21-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.05.08 1.61 1.08 1.61 1.08.94 1.6 2.46 1.14 3.06.87.09-.68.37-1.14.67-1.4-2.33-.26-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.26-.47-1.33.1-2.78 0 0 .88-.28 2.89 1.08a10.03 10.03 0 015.26 0c2.01-1.36 2.89-1.08 2.89-1.08.57 1.45.21 2.52.1 2.78.67.74 1.08 1.67 1.08 2.82 0 4.03-2.46 4.92-4.8 5.18.38.33.71.97.71 1.96 0 1.42-.01 2.56-.01 2.91 0 .28.19.61.72.5A10.5 10.5 0 0022.5 12C22.5 6.2 17.8 1.5 12 1.5z"/>
+            </svg>
+          </div>
           <div>
             <strong>GitHub: pong159</strong>
             <span>รวมไฟล์ดาวน์โหลด Releases ทุกเวอร์ชัน</span>
@@ -540,7 +567,7 @@
         enabled: true,
         badge: "ประกาศล่าสุด",
         text: "Tela Studio v1.4.2 เปิดให้ดาวน์โหลดแล้ว! ผู้ใช้เดิมเวอร์ชัน v1.3.8 ลงไป แนะนำดาวน์โหลดไฟล์ .zip ใหม่แตกทับโฟลเดอร์เดิมครับ",
-        link_label: "ดาวน์โหลด v1.4.2 ↗",
+        link_label: "ดาวน์โหลดโปรแกรมฟรี v1.4.2 ↗",
         link_url: "https://github.com/pong159/Tela-Studio-Pro-Portable/releases/latest"
       },
       news: [
@@ -550,7 +577,7 @@
           tag_type: "release",
           title: "ปล่อยอัปเดต Tela Studio v1.4.2 — พูดไทยชัดขึ้น & ปรับค่าอัตโนมัติตามสเปกเครื่อง",
           summary: "ปรับ Preset ตัวละครพูดไทยเป็นโหมดความคมชัดสูง 90%+, เพิ่มตัวเลือกกำหนดจำนวนช็อต 1–5 ช็อต และเพิ่มตารางสเปก GPU VRAM ↔ RAM เครื่องชัดเจน",
-          link_label: "ดาวน์โหลด v1.4.2",
+          link_label: "ดาวน์โหลดโปรแกรมฟรี v1.4.2",
           link_url: "https://github.com/pong159/Tela-Studio-Pro-Portable/releases/latest"
         }
       ],
@@ -570,7 +597,7 @@
             "Stand-alone 100% หรือเชื่อมใช้โมเดลร่วมกับ ComfyUI"
           ],
           primary_btn: {
-            label: "⬇ ดาวน์โหลดเวอร์ชันล่าสุด",
+            label: "⬇ ดาวน์โหลดโปรแกรมฟรี (เวอร์ชันล่าสุด)",
             url: "https://github.com/pong159/Tela-Studio-Pro-Portable/releases/latest"
           },
           secondary_btns: [
@@ -623,14 +650,18 @@
       const noticeWrap = document.getElementById("notice-wrap");
       const bn = currentData.banner_notice;
       if (bn && bn.enabled && bn.text) {
+        const defaultVer = (currentData.projects || []).find((p) => p.github_repo && p.github_repo === bn.github_repo)?.version || "v1.4.2";
+        const bnText = String(bn.text).replace(/\{\{LATEST_VERSION\}\}/g, defaultVer);
+        const bnLinkLabel = String(bn.link_label || "ดูรายละเอียด ↗").replace(/\{\{LATEST_VERSION\}\}/g, defaultVer);
+        const repoAttr = bn.github_repo ? ` data-github-repo="${esc(bn.github_repo)}"` : "";
         noticeWrap.style.display = "block";
         noticeWrap.innerHTML = `
-          <div class="notice-bar" role="status">
+          <div class="notice-bar" role="status"${repoAttr}>
             <div class="notice-left">
               <span class="notice-badge">${esc(bn.badge || "ประกาศ")}</span>
-              <span>${esc(bn.text)}</span>
+              <span class="notice-text" data-tpl="${esc(bn.text)}">${esc(bnText)}</span>
             </div>
-            ${bn.link_url ? `<a class="notice-link" href="${esc(bn.link_url)}" target="_blank" rel="noopener noreferrer">${esc(bn.link_label || "ดูรายละเอียด ↗")}</a>` : ""}
+            ${bn.link_url ? `<a class="notice-link" data-tpl="${esc(bn.link_label || "ดูรายละเอียด ↗")}" href="${esc(bn.link_url)}" target="_blank" rel="noopener noreferrer">${esc(bnLinkLabel)}</a>` : ""}
           </div>
         `;
       } else {
@@ -680,7 +711,7 @@
             <div>
               <div class="project-head">
                 <h3>${esc(p.name)}</h3>
-                ${p.version ? `<span class="ver-badge mono">${esc(p.version)}</span>` : ""}
+                ${p.version ? `<span class="ver-badge mono"${p.github_repo ? ` data-github-repo="${esc(p.github_repo)}"` : ""}>${esc(p.version)}</span>` : ""}
                 <span class="tag ${statusClass}">${esc(p.status_label || "")}</span>
               </div>
               <p class="project-tagline">${esc(p.tagline)}</p>
@@ -709,11 +740,68 @@
       applyTheme(next);
     });
 
+    async function fetchLatestGitHubTag(repo) {
+      const cacheKey = "khumsub_gh_rel_" + repo;
+      try {
+        const cached = JSON.parse(sessionStorage.getItem(cacheKey) || "null");
+        if (cached && cached.tag && (Date.now() - cached.ts) < 10 * 60 * 1000) {
+          return cached.tag;
+        }
+      } catch (_) {}
+      try {
+        const res = await fetch(`https://api.github.com/repos/${repo}/releases/latest`, {
+          headers: { Accept: "application/vnd.github+json" },
+        });
+        if (!res.ok) return null;
+        const json = await res.json();
+        const tag = String(json.tag_name || "").trim();
+        if (tag) {
+          try { sessionStorage.setItem(cacheKey, JSON.stringify({ tag, ts: Date.now() })); } catch (_) {}
+          return tag;
+        }
+      } catch (_) {}
+      return null;
+    }
+
+    function applyRepoTagToDom(repo, tag) {
+      document.querySelectorAll(`.ver-badge[data-github-repo="${repo}"]`).forEach((el) => {
+        el.textContent = tag;
+      });
+      document.querySelectorAll(`.notice-bar[data-github-repo="${repo}"]`).forEach((bar) => {
+        const txtEl = bar.querySelector(".notice-text");
+        if (txtEl) {
+          const tpl = txtEl.getAttribute("data-tpl") || txtEl.textContent || "";
+          txtEl.textContent = tpl.includes("{{LATEST_VERSION}}")
+            ? tpl.replace(/\{\{LATEST_VERSION\}\}/g, tag)
+            : tpl.replace(/\bv\d+\.\d+(?:\.\d+)?\b/, tag);
+        }
+        const lnkEl = bar.querySelector(".notice-link");
+        if (lnkEl) {
+          const tpl = lnkEl.getAttribute("data-tpl") || lnkEl.textContent || "";
+          lnkEl.textContent = tpl.includes("{{LATEST_VERSION}}")
+            ? tpl.replace(/\{\{LATEST_VERSION\}\}/g, tag)
+            : tpl.replace(/\bv\d+\.\d+(?:\.\d+)?\b/, tag);
+        }
+      });
+    }
+
+    async function syncLatestGitHubReleases(data) {
+      const repos = new Set();
+      if (data?.banner_notice?.github_repo) repos.add(data.banner_notice.github_repo);
+      (data?.projects || []).forEach((p) => { if (p.github_repo) repos.add(p.github_repo); });
+      await Promise.all(
+        Array.from(repos).map(async (repo) => {
+          const tag = await fetchLatestGitHubTag(repo);
+          if (tag) applyRepoTagToDom(repo, tag);
+        })
+      );
+    }
+
     // Load central news.json (cache-busted so updates appear immediately)
     fetch("./news.json?t=" + Date.now())
       .then((r) => (r.ok ? r.json() : FALLBACK_DATA))
-      .then((data) => renderHub(data))
-      .catch(() => renderHub(FALLBACK_DATA));
+      .then((data) => { renderHub(data); syncLatestGitHubReleases(data); })
+      .catch(() => { renderHub(FALLBACK_DATA); syncLatestGitHubReleases(FALLBACK_DATA); });
   </script>
 </body>
 </html>
