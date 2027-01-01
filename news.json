@@ -4,7 +4,7 @@
     "enabled": true,
     "badge": "ประกาศล่าสุด",
     "github_repo": "pong159/Tela-Studio-Pro-Portable",
-    "text": "Tela Studio {{LATEST_VERSION}} เปิดให้ดาวน์โหลดแล้ว! ผู้ใช้เวอร์ชัน v1.3.8 ลงไป กรุณาดาวน์โหลดไฟล์ .zip ใหม่แตกทับโฟลเดอร์เดิมครับ",
+    "text": "Tela Studio {{LATEST_VERSION}} เปิดให้ดาวน์โหลดแล้ว! ผู้ใช้เวอร์ชัน v1.3.8 ลงไป กรุณาดาวน์โหลดไฟล์ .zip ใหม่แตกทับโฟลเดอร์เดิมครับ.. ถ้าโปรแกรม Error หรือเจนไม่ออก แชทมาบอกแอดมิน เพื่อแก้ไขให้โปรแกรมเสถียรใช้ไปยาวๆ ครับ",
     "link_label": "ดาวน์โหลดโปรแกรมฟรี {{LATEST_VERSION}} ↗",
     "link_url": "https://github.com/pong159/Tela-Studio-Pro-Portable/releases/latest"
   },
