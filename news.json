@@ -46,8 +46,8 @@
       "status": "active",
       "status_label": "พร้อมใช้งาน · ฟรีตลอดชีพ",
       "tagline": "สตูดิโอสร้างวิดีโอพร้อมเสียงพูดภาษาไทยและภาพนิ่ง AI รันบนการ์ดจอ NVIDIA RTX ในเครื่องตัวเอง 100% ไม่มีลายน้ำ",
-      "image_light": "./assets/tela-light.jpg",
-      "image_dark": "./assets/tela-dark.jpg",
+      "image_light": "./assets/tela-light.jpg?v=144",
+      "image_dark": "./assets/tela-dark.jpg?v=144",
       "highlights": [
         "พูดภาษาไทยชัด & ปากตรงคำ (Ref2VA / T2V / FL2VA)",
         "สร้างภาพนิ่งตัวอักษรคมชัด (Ideogram 4.6) & อัพสเกล 2K",
